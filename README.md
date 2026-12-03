@@ -1,258 +1,263 @@
 
-<!-- ================================================= -->
-<!-- PRAVEEN S | ANIMATED PYTHON FULL STACK PROFILE    -->
-<!-- DESIGN: CYBER / GITSKINS INSPIRED                  -->
-<!-- ================================================= -->
-
 <div align="center">
 
-<img width="100%" src="https://www.gitskins.com/api/section/hero?username=Praveensri101&theme=cyber" alt="Praveen developer profile hero"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,35:123B59,70:245B87,100:06B6D4&height=210&section=header&text=PRAVEEN%20S&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=20"/>
 
 <br/>
 
-<img width="100%" src="https://www.gitskins.com/api/section/wordmark?username=Praveensri101&theme=cyber" alt="Animated developer wordmark"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=PYTHON+FULL+STACK+DEVELOPER;BUILDING+REAL+WORLD+APPLICATIONS;BACKEND+%7C+FRONTEND+%7C+DATABASE;LEARN.+BUILD.+INNOVATE." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Python+%7C+Flask+%7C+REST+APIs;HTML+%7C+CSS+%7C+JavaScript+%7C+Bootstrap;MySQL+%7C+Oracle+SQL;Building+Practical+Web+Applications" alt="Developer introduction"/>
 
 <br/><br/>
 
 <a href="https://github.com/Praveensri101">
-<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Code-090B18?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/GitHub-View%20My%20Code-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/praveen-s-09839825a/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-090B18?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://praveensri101.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Praveensri101&label=PROFILE%20VIEWS&color=0891B2&style=flat-square" alt="Profile views"/>
+
 </div>
 
 ---
 
-## ABOUT ME
+## About Me
 
-<div align="center">
+Hello! I'm **Praveen S**, a B.Tech Computer Science and Business Systems graduate interested in building practical web applications and backend solutions.
 
-**PYTHON FULL STACK DEVELOPER**
+My primary development focus is Python Full Stack Development, with hands-on project work using Python, Flask, SQL databases, HTML, CSS, JavaScript and Bootstrap.
 
-Building practical web applications through Python, frontend technologies, APIs and database systems.
+I enjoy developing database-driven applications, working with REST APIs, solving practical programming problems and continuously improving my development skills.
 
-</div>
-
-```yaml
-Name: Praveen S
-Role: Python Full Stack Developer
-Primary Language: Python
-
-Frontend:
-  - HTML5
-  - CSS3
-  - JavaScript
-  - Bootstrap 5
-
-Backend:
-  - Python
-  - Flask
-  - REST APIs
-
-Database:
-  - MySQL
-  - Oracle SQL
-  - SQLite
-
-Tools:
-  - Git
-  - GitHub
-  - VS Code
-  - Streamlit
-
-Certifications:
-  - ServiceNow CSA
-  - ServiceNow CAD
-
-Currently Learning:
-  - React.js
-  - Advanced JavaScript
-```
+- 🎯 **Career Focus:** Python Full Stack Developer
+- 🐍 **Backend:** Python and Flask
+- 🌐 **Frontend:** HTML, CSS, JavaScript and Bootstrap
+- 🗄️ **Database:** MySQL, Oracle SQL and SQLite
+- 🔧 **Tools:** Git, GitHub and VS Code
+- 📚 **Currently Learning:** React.js and Advanced JavaScript
+- 🏅 **Certifications:** ServiceNow CSA and CAD
 
 ---
 
-## TECHNOLOGY ECOSYSTEM
+## Technical Skills
 
-<div align="center">
+### Programming Languages
 
-<img src="https://www.gitskins.com/api/section/stack?username=Praveensri101&theme=cyber" alt="Animated technology stack"/>
-
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=python,js&theme=light" alt="Python and JavaScript"/>
+</p>
 
 ### Frontend Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Frontend skills"/>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=light" alt="Frontend technologies"/>
 </p>
+
+- HTML5 and CSS3
+- JavaScript ES6+
+- Bootstrap 5
+- Responsive Web Design
+- Flexbox and CSS Grid
+- DOM Manipulation
+- Event Handling
+- Form Validation
 
 ### Backend Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,flask&theme=dark" alt="Backend skills"/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,flask&theme=light" alt="Backend technologies"/>
 </p>
 
-### Database Technologies
+- Python
+- Flask
+- REST API Development
+- CRUD Operations
+- Object-Oriented Programming
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Database skills"/>
+### Database Management
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=light" alt="Database technologies"/>
 </p>
+
+- MySQL
+- Oracle SQL
+- SQLite
+- SQL Joins and Subqueries
+- Aggregate Functions
+- Database Operations
 
 ### Development Tools
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="Development tools"/>
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=light" alt="Development tools"/>
 </p>
 
-### IoT & Enterprise
+- Visual Studio Code
+- Git and GitHub
+- MySQL Workbench
+- Browser Developer Tools
+- Streamlit
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino"/>
-</p>
+### IoT & Enterprise Technologies
 
-- ServiceNow CSA Certified
-- ServiceNow CAD Certified
 - Arduino
 - NodeMCU
 - ESP32
+- ServiceNow CSA Certified
+- ServiceNow CAD Certified
 
-### Currently Exploring
+### Currently Learning
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,js&theme=dark" alt="Learning technologies"/>
+<p>
+<img src="https://skillicons.dev/icons?i=react,js&theme=light" alt="Learning technologies"/>
 </p>
 
----
-
-## SELECTED PROJECTS
-
-<div align="center">
-
-<img src="https://www.gitskins.com/api/section/projects?username=Praveensri101&theme=cyber" alt="GitHub project visualization"/>
-
-</div>
-
-### Smart Helmet Monitoring System
-
-`Python` `Flask` `Blynk` `IoT`
-
-- Real-time gas monitoring.
-- Temperature and humidity monitoring.
-- GPS tracking.
-- Force sensor monitoring.
-- Automatic dashboard refresh.
-- Historical sensor data API.
-
-### OpenHire – Job Portal
-
-`Python` `Flask` `SQLite`
-
-- Candidate and recruiter authentication.
-- Job portal functionality.
-- Database integration.
-- Backend application development.
-
-### Lead To Learning
-
-`Web Development` `Firebase Firestore`
-
-- Learning-oriented web application.
-- Cloud database integration.
-
-### Personal Developer Portfolio
-
-`HTML` `CSS` `JavaScript`
-
-- Personal developer portfolio.
-- Technical skills and project presentation.
-
-### Resume Checker
-
-- Resume evaluation project.
-- Resume improvement and job-readiness focus.
-
-### Self Navigation Project
-
-- Navigation-related application project.
+- React.js
+- Advanced JavaScript
+- Modern Full Stack Development
 
 ---
 
-## GITHUB PERFORMANCE
+## Featured Projects
 
-<div align="center">
+These projects demonstrate my practical exposure to backend development, database integration, APIs, frontend development and IoT.
 
-<img src="https://www.gitskins.com/api/section/stats?username=Praveensri101&theme=cyber" width="100%" alt="Live GitHub statistics"/>
+### 1. Smart Helmet Monitoring System
 
-<br/><br/>
+**Python | Flask | Blynk | IoT**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Praveensri101&show_icons=true&hide_border=true&bg_color=090B18&title_color=00E5FF&icon_color=9D4EDD&text_color=FFFFFF" alt="GitHub statistics"/>
+An IoT-based monitoring application that displays sensor information through a Flask web dashboard.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveensri101&layout=compact&hide_border=true&bg_color=090B18&title_color=00E5FF&text_color=FFFFFF" alt="Most used languages"/>
+**Key Features**
+- Real-time gas sensor monitoring
+- Temperature and humidity monitoring
+- GPS location tracking
+- Force sensor monitoring
+- Automatic dashboard data refresh
+- Historical sensor data API
 
-<br/><br/>
+**Technical Highlights**
+- Flask backend development
+- Integration with Blynk sensor data
+- Dashboard API endpoints
+- JSON-based data handling
 
-<img width="85%" src="https://streak-stats.demolab.com?user=Praveensri101&theme=transparent&hide_border=true&background=090B18&stroke=00E5FF&ring=9D4EDD&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA" alt="Contribution streak"/>
+### 2. OpenHire – Job Portal
 
-</div>
+**Python | Flask | SQLite | HTML | CSS**
+
+A job portal application designed to provide separate authentication and workflows for candidates and recruiters.
+
+**Key Features**
+- Candidate registration and login
+- Recruiter registration and login
+- Database integration
+- Job portal workflows
+- Backend application functionality
+
+**Technical Highlights**
+- Flask application development
+- SQLite database integration
+- Authentication workflows
+- CRUD operations
+
+### 3. Lead To Learning
+
+**Web Development | Firebase Firestore**
+
+A learning-oriented web application involving cloud database integration.
+
+### 4. Personal Developer Portfolio
+
+**HTML | CSS | JavaScript**
+
+A personal website to present my technical skills, projects and development journey.
+
+### 5. Resume Checker
+
+A project focused on resume evaluation and improving job application readiness.
+
+### 6. Self Navigation Project
+
+A project exploring navigation-related functionality and technology.
 
 ---
 
-## CONTRIBUTION UNIVERSE
+## Education
 
-<div align="center">
+**Bachelor of Technology – Computer Science and Business Systems**
 
-<img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=Praveensri101&theme=cyber&style=snake" alt="Animated contribution snake"/>
+M. Kumarasamy College of Engineering, Karur
 
-<br/><br/>
+2022 – 2026
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Praveensri101&bg_color=090B18&color=00E5FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
-
-</div>
+**CGPA: 7.18 / 10**
 
 ---
 
-## PROFESSIONAL CERTIFICATIONS
+## Certifications
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/ServiceNow-CSA%20Certified-00A3E0?style=for-the-badge&logo=servicenow&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/ServiceNow-CAD%20Certified-9D4EDD?style=for-the-badge&logo=servicenow&logoColor=white"/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ServiceNow-CAD%20Certified-6246EA?style=for-the-badge&logo=servicenow&logoColor=white"/>
 
 </div>
 
 ---
 
-## CONNECT WITH ME
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Praveensri101&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=FFFFFF" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveensri101&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF" alt="Most used languages"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=Praveensri101&theme=transparent&hide_border=true&background=0D1117&stroke=22D3EE&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm interested in Python development opportunities where I can contribute to real-world applications, strengthen my backend development skills and grow as a Full Stack Developer.
 
 <div align="center">
 
 <a href="https://github.com/Praveensri101">
-<img src="https://img.shields.io/badge/GitHub-090B18?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/GitHub-Praveensri101-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/praveen-s-09839825a/">
-<img src="https://img.shields.io/badge/LinkedIn-090B18?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/LinkedIn-Praveen%20S-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://praveensri101.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-090B18?style=for-the-badge&logo=googlechrome&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=googlechrome"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING;BUILDING+THE+FUTURE+WITH+CODE;SEE+YOU+IN+THE+NEXT+COMMIT." alt="Animated footer text"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=BUILDING+APPLICATIONS+THAT+SOLVE+PROBLEMS;LEARNING+TODAY.+BUILDING+TOMORROW." alt="Closing animation"/>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,40:6D28D9,100:090B18&height=130&section=footer&animation=twinkling" alt="Animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:164E63,100:0D1117&height=120&section=footer" alt="Footer"/>
 
-**PYTHON FULL STACK DEVELOPER · ENGINEERING TOMORROW**
+**Python Full Stack Developer | Building Practical Digital Solutions**
 
 </div>
