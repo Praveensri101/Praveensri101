@@ -52,15 +52,15 @@ Name: Praveen S
 Role: Python Full Stack Developer
 Primary Language: Python
 Frontend: HTML, CSS, JavaScript, Bootstrap
-Backend: Python, Flask
-Database: MySQL, Oracle SQL, SQLite
+Backend: Python, React.js
+Database: MySQL, Oracle SQL
 Development Tools: VS Code, Git, GitHub
 Enterprise: ServiceNow CSA & CAD Certified
 Currently Learning: React.js, Advanced JavaScript
 Interests:
   - Full-Stack Web Development
+  - Frontend Development
   - Backend Development
-  - REST API Development
   - Database Management
   - Modern Web Technologies
 Mission: Build useful and scalable digital solutions
