@@ -108,7 +108,7 @@ Mission: Build useful and scalable digital solutions
 
 - Python
 - JavaScript
-- Flask
+- Django
 - REST API Development
 - Object-Oriented Programming
 
@@ -190,7 +190,7 @@ Mission: Build useful and scalable digital solutions
 
 ### 🪖 Smart Helmet Monitoring System
 
-`PYTHON` `FLASK` `BLYNK` `IOT`
+`PYTHON` `FLASK` `REST API` `HTML` `CSS` `JAVASCRIPT` `BLYNK IoT` `GPS INTEGRATION` `SENSOR INTEGRATION` `DATA VISUALIZATION`
 
 An IoT-based monitoring dashboard for displaying sensor information and safety-related data.
 
@@ -214,7 +214,7 @@ A job portal application designed to connect candidates and recruiters.
 
 ### 📚 Lead To Learning
 
-`WEB DEVELOPMENT` `FIREBASE FIRESTORE`
+`WEB DEVELOPMENT` `HTML5` `CSS` `BOOTSTRAP` `JS` `FIREBASE FIRESTORE`
 
 - Learning-oriented web application
 - Cloud database integration
@@ -229,11 +229,13 @@ A job portal application designed to connect candidates and recruiters.
 
 ### 📄 Resume Checker
 
+`HTML` `CSS` `JAVASCRIPT` `PYTHON` `FLASK` `SQL` `NLP` `ATS SCORING`
 - Resume evaluation project
 - Resume improvement and job-readiness focus
 
 ### 🧭 Self Navigation Project
 
+`ARDUINO` `EMBEDDED C` `SENSOR INTEGRATION` `MOTOR CONTROL` `AUTONOMOUS NAVIGATION`
 - Navigation-related application project
 
 ---
