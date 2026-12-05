@@ -165,7 +165,7 @@ Mission: Build useful and scalable digital solutions
 - ServiceNow CSA
 - ServiceNow CAD
 
-### 📚 Currently Exploring
+### 📚 Framework and Libraries in Progress
 
 <div align="center">
 
@@ -203,7 +203,7 @@ An IoT-based monitoring dashboard for displaying sensor information and safety-r
 
 ### 💼 OpenHire – Job Portal
 
-`PYTHON` `FLASK` `SQLITE`
+`PYTHON` `FLASK` `MySQL`
 
 A job portal application designed to connect candidates and recruiters.
 
@@ -221,7 +221,7 @@ A job portal application designed to connect candidates and recruiters.
 
 ### 🌐 Personal Developer Portfolio
 
-`HTML` `CSS` `JAVASCRIPT`
+`HTML` `CSS` `JAVASCRIPT` `BOOTSTRAP`
 
 - Personal portfolio website
 - Technical skills showcase
